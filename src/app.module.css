@@ -1,0 +1,20 @@
+.main {
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+}
+
+h1 {
+  margin: 0.5rem;
+}
+
+h2 {
+  margin: 1rem;
+}
+
+section {
+  border: 0.2rem solid #bbb;
+  border-radius: 11px;
+  height: 18rem;
+  min-width: 16rem;
+}
